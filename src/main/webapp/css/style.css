@@ -1,0 +1,94 @@
+:root { --blue:#1e6fd9; --blue-dark:#15509c; --bg:#f2f6fb; --text:#223; --muted:#6b7a90; --line:#e2e8f0;
+        --green:#1f9d55; --red:#d64545; --amber:#e8a20c; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Segoe UI", Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); }
+a { color:var(--blue); text-decoration:none; }
+h2 { margin:0 0 16px; }
+h3 { margin:0 0 12px; }
+.muted { color:var(--muted); }
+.container { max-width:1150px; margin:24px auto; padding:0 16px; min-height:70vh; }
+
+/* navbar */
+.navbar { background:linear-gradient(90deg,#1e6fd9,#2bb3c0); color:#fff; display:flex; align-items:center; gap:24px; padding:10px 24px; flex-wrap:wrap; }
+.navbar .brand { font-weight:700; font-size:1.2rem; }
+.navbar .links { display:flex; gap:4px; flex:1; flex-wrap:wrap; }
+.navbar .links a { color:#fff; padding:8px 14px; border-radius:6px; }
+.navbar .links a:hover, .navbar .links a.active { background:rgba(255,255,255,.22); }
+.navbar .user { display:flex; align-items:center; gap:10px; }
+
+/* buttons */
+.btn { display:inline-block; border:1px solid var(--line); background:#fff; color:var(--text); padding:8px 14px; border-radius:6px; cursor:pointer; font-size:.95rem; }
+.btn:hover { filter:brightness(.96); }
+.btn-primary { background:var(--blue); border-color:var(--blue); color:#fff; }
+.btn-success { background:var(--green); border-color:var(--green); color:#fff; }
+.btn-danger  { background:var(--red); border-color:var(--red); color:#fff; }
+.btn-light   { background:rgba(255,255,255,.2); border-color:rgba(255,255,255,.5); color:#fff; }
+.btn-small { padding:4px 10px; font-size:.85rem; }
+.btn-big { padding:12px 22px; font-size:1.05rem; margin-top:14px; }
+.btn-block { width:100%; margin-top:14px; }
+
+/* panels, cards */
+.panel { background:#fff; border-radius:10px; padding:18px 20px; margin-bottom:20px; box-shadow:0 1px 4px rgba(20,40,80,.08); }
+.panel-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:16px; margin-bottom:20px; }
+.card.stat { background:#fff; border-radius:10px; padding:18px; box-shadow:0 1px 4px rgba(20,40,80,.08); display:flex; flex-direction:column; gap:4px; border-left:5px solid var(--blue); }
+.card.stat .num { font-size:1.7rem; font-weight:700; }
+.card.stat.warn { border-color:var(--amber); } .card.stat.good { border-color:var(--green); } .card.stat.bad { border-color:var(--red); }
+
+/* forms */
+label { display:block; font-size:.85rem; color:var(--muted); margin-bottom:4px; }
+input[type=text], input[type=email], input[type=password], input[type=number], input[type=date], select {
+  width:100%; padding:9px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:.95rem; background:#fff; }
+input:focus, select:focus { outline:2px solid #9cc4f5; border-color:var(--blue); }
+.grid-form { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; align-items:end; }
+.filter-bar { display:flex; gap:10px; margin-bottom:14px; flex-wrap:wrap; }
+.filter-bar input, .filter-bar select { width:auto; min-width:200px; }
+.push-right { margin-left:auto; }
+form.inline { display:inline; }
+.actions { white-space:nowrap; } .actions form { display:inline; }
+
+/* tables */
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; }
+th, td { padding:10px 12px; text-align:left; border-bottom:1px solid var(--line); vertical-align:middle; }
+th { background:#f7f9fc; font-size:.8rem; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+td.empty { text-align:center; color:var(--muted); padding:28px; }
+.r { text-align:right; }
+
+/* badges */
+.badge { display:inline-block; padding:3px 10px; border-radius:20px; font-size:.75rem; font-weight:600; background:#e2e8f0; }
+.s-RECEIVED { background:#e0ecff; color:#1d4ed8; } .s-WASHING { background:#fff3cd; color:#8a6100; }
+.s-READY { background:#d6f5e3; color:#13794a; }    .s-DELIVERED { background:#e5e7eb; color:#374151; }
+.p-PAID { background:#d6f5e3; color:#13794a; }     .p-UNPAID { background:#fde2e2; color:#b42323; }
+.status-select { width:auto; font-weight:600; }
+
+/* alerts */
+.alert { padding:10px 14px; border-radius:6px; margin-bottom:16px; }
+.alert.success { background:#d6f5e3; color:#13794a; } .alert.error { background:#fde2e2; color:#b42323; }
+
+/* order summary */
+.totals { width:auto; min-width:300px; margin-left:auto; }
+.totals td { border:none; padding:6px 12px; } .totals td:last-child { text-align:right; }
+.totals .grand td { font-size:1.2rem; font-weight:700; border-top:2px solid var(--text); }
+.summary { text-align:right; }
+
+/* login */
+.login-page { display:flex; align-items:center; justify-content:center; min-height:100vh; background:linear-gradient(135deg,#1e6fd9,#2bb3c0); }
+.login-box { background:#fff; padding:32px; border-radius:12px; width:360px; box-shadow:0 10px 30px rgba(0,0,0,.2); }
+.login-box h1 { margin:0; font-size:1.5rem; } .login-box label { margin-top:14px; }
+.hint { text-align:center; color:var(--muted); font-size:.85rem; margin-top:16px; }
+
+/* invoice */
+.toolbar { display:flex; gap:10px; margin-bottom:16px; }
+.invoice { background:#fff; max-width:800px; margin:0 auto; padding:32px 36px; border-radius:10px; box-shadow:0 1px 6px rgba(20,40,80,.12); }
+.inv-head { display:flex; justify-content:space-between; border-bottom:3px solid var(--blue); padding-bottom:14px; margin-bottom:18px; }
+.inv-head h1 { margin:0 0 4px; font-size:1.5rem; color:var(--blue); }
+.inv-meta { text-align:right; } .inv-meta h2 { margin:0 0 6px; letter-spacing:.15em; } .inv-meta p, .inv-head p { margin:2px 0; }
+.inv-cust { background:#f7f9fc; padding:12px 14px; border-radius:6px; margin-bottom:18px; line-height:1.5; }
+.inv-totals { margin-top:16px; } .inv-foot { margin-top:24px; border-top:1px dashed #bbb; padding-top:14px; }
+.footer { text-align:center; color:var(--muted); padding:18px; font-size:.85rem; }
+
+@media print {
+  .no-print { display:none !important; }
+  body { background:#fff; } .invoice { box-shadow:none; padding:0; max-width:100%; } .container { margin:0; max-width:100%; }
+}
