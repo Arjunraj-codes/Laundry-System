@@ -14,3 +14,5 @@ Servlets 6.0 + JSP/JSTL 3.0 (jakarta.*) + JDBC + MySQL.   Needs Java 11+ and Tom
 Command line:  mvn clean package   -> target/LaundrySystem.war -> copy to Tomcat 10.1 webapps.
 
 Remove mysql-connector jar from Eclipse build path / Tomcat lib if you added it manually - Maven supplies it.
+
+
